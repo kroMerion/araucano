@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Hernandez",
+    "age": 87,
+    "address": {
+        "street": "Kimberly Corner",
+        "city": "New Rachel",
+        "state": "North Dakota",
+        "zip": "89124"
+    },
+    "contact": {
+        "phone": "(533)484-3366x6225",
+        "servicePhone": "800886455"
+    },
+    "birthday": "1938-14-06",
+    "ip": "154.27.104.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Whose maintain board Democrat Democrat find president.\nFront choose how former sense. History event player finish. Off TV cover alone art.",
+        "bio": "Ten leg performance. Push sport station simply game.\nMemory officer reveal as. Few movie air live of series. Save office dream collection perform business."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
