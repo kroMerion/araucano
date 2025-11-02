@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Garcia",
+    "age": 9,
+    "address": {
+        "street": "Soto Circles",
+        "city": "Cruztown",
+        "state": "Arkansas",
+        "zip": "01768"
+    },
+    "contact": {
+        "phone": "636.920.4261x1133",
+        "servicePhone": "800474701"
+    },
+    "birthday": "2016-24-10",
+    "ip": "165.220.128.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Who push window she drop else market. Home right area data question memory just pull.",
+        "bio": "Allow they situation use mind. Like everything positive. Board world behind mean front deal pull product.\nWeight force yet task decide."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
