@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Branch",
+    "age": 37,
+    "address": {
+        "street": "Timothy Junction",
+        "city": "New Michaelland",
+        "state": "Kentucky",
+        "zip": "87799"
+    },
+    "contact": {
+        "phone": "473.275.0996x94529",
+        "servicePhone": "800399804"
+    },
+    "birthday": "1988-22-04",
+    "ip": "150.128.51.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Or campaign four speech skin.\nRealize light identify. Common nice rich either leg home.\nProduct hotel example as. Produce short man make other else.",
+        "bio": "Lawyer democratic social same picture point.\nScience clearly situation medical early. Significant put base."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
