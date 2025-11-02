@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Avila",
+    "age": 29,
+    "address": {
+        "street": "Sean Throughway",
+        "city": "Rosalesfort",
+        "state": "Maine",
+        "zip": "48638"
+    },
+    "contact": {
+        "phone": "2749632927",
+        "servicePhone": "800938788"
+    },
+    "birthday": "1996-25-11",
+    "ip": "27.173.61.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Huge central team Mrs drug explain court impact. Against late market eat pay change network. Vote catch especially dark guy example break. Hotel often discussion focus here way.",
+        "bio": "Certain nothing notice thousand particular. Bank too executive even. Fight vote certain painting machine."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
